@@ -1,24 +1,27 @@
 # Hi, I'm Amir 👋
 
-Computer Science student interested in **machine learning** and building small, useful tools — usually for the games I play.
+Computer Science student interested in **machine learning** and building small, useful tools — usually for the games I play and the markets I follow.
 
 ## 🛠 What I work with
 
 - **Python** — ML coursework and notebooks (scikit-learn, pandas)
 - **JavaScript / HTML / CSS** — single-file web tools, no build step
+- **Cloudflare Workers** — serverless bots that run on a schedule
 - **Git & GitHub Pages** — shipping things people can actually open
 
-## 🎪 Featured project
+## 🎪 Featured projects
 
 ### [Midway of Madness Tracker](https://amirapexx.github.io/Midway-Tracker/)
-A free, no-install progress tracker and guide for *Midway of Madness*, the co-op roguelite mode in Dota 2's Dark Carnival event.
+Progress tracker and guide for *Midway of Madness*, the co-op roguelite mode in Dota 2's Dark Carnival event — all 31 heroes with meta scores, tiers, builds and Antique recipes. Progress saved locally in your browser.
 
-- Track wins across all 31 heroes, with best difficulty and build notes
-- Hero guides with tier list, meta scores, Souvenirs and shop pools
-- Full Antique recipe trees with gold costs
-- Progress saved locally in your browser — nothing is sent anywhere
+### [prices-bot](https://github.com/amirapExx/prices-bot)
+Hourly Telegram market bot on a Cloudflare Worker: Iran gold/tether, BTC, ETH and NVDA with gradient charts, a daily outlook (trend, RSI, Fear & Greed) and a locked trigger endpoint. Survives individual data-source failures.
 
-**Live site:** https://amirapexx.github.io/Midway-Tracker/ · **Repo:** [amirapExx/Midway-Tracker](https://github.com/amirapExx/Midway-Tracker)
+### [FM26 Talent Hub](https://amirapexx.github.io/fm26-talent-hub/)
+Football Manager 2026 talent hub: top 120 wonderkids with filters and a personal shortlist, 84 famous-academy graduates from 14 academies, and a tracker for your own academy prospects.
+
+### [Penguins: Which model actually wins?](https://github.com/amirapExx/penguins-model-comparison)
+Honest 5-fold CV comparison of KNN, Decision Tree, Random Forest and Logistic Regression on Palmer Penguins — plus why scaling matters for KNN (78.4% → 99.1%) and K-Means clustering.
 
 ## 🌱 Currently
 

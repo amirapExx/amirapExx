@@ -17,8 +17,8 @@ Progress tracker and guide for *Midway of Madness*, the co-op roguelite mode in 
 ### [prices-bot](https://github.com/amirapExx/prices-bot)
 Hourly Telegram market bot on a Cloudflare Worker: Iran gold/tether, BTC, ETH and NVDA with gradient charts, a daily outlook (trend, RSI, Fear & Greed) and a locked trigger endpoint. Survives individual data-source failures.
 
-### [FM26 Talent Hub](https://amirapexx.github.io/fm26-talent-hub/)
-Football Manager 2026 talent hub: top 120 wonderkids with filters and a personal shortlist, 84 famous-academy graduates from 14 academies, and a tracker for your own academy prospects.
+### [FM27 Talent Hub](https://amirapexx.github.io/fm27-talent-hub/)
+Football Manager 2027 talent hub led by a **Squad Analyzer**: screenshot your squad and get a sporting-director report — sell verdicts with reasons, formation-aware gaps, succession planning, and two contrasting targets per need. Plus 105 wonderkids and 168 academy talents. **Repo:** [amirapExx/fm27-talent-hub](https://github.com/amirapExx/fm27-talent-hub)
 
 ### [Penguins: Which model actually wins?](https://github.com/amirapExx/penguins-model-comparison)
 Honest 5-fold CV comparison of KNN, Decision Tree, Random Forest and Logistic Regression on Palmer Penguins — plus why scaling matters for KNN (78.4% → 99.1%) and K-Means clustering.
